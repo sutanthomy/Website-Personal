@@ -1,0 +1,78 @@
+# My Money - Git Ignore File
+
+# Konfigurasi Database (jangan commit file dengan password!)
+config.php
+
+# File Setup (hapus setelah instalasi)
+setup.php
+
+# Folder Upload (foto profil user)
+uploads/*
+!uploads/.htaccess
+
+# Backup Database
+*.sql.gz
+*.sql.zip
+backup/
+
+# Log Files
+*.log
+error.log
+access.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Composer
+vendor/
+composer.lock
+
+# NPM
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Cache
+cache/
+tmp/
+temp/
+
+# Session
+sessions/
+
+# PHPUnit
+phpunit.xml
+.phpunit.result.cache
+
+# Coverage
+coverage/
+clover.xml
+
+# Build
+build/
+dist/
